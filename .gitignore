@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 测试临时文件
+tests/e2e/_tmp*
+
+# 日志
+*.log
+
+# 编辑器
+.vscode/
+.idea/
